@@ -29,3 +29,32 @@ nav,.wrap{max-width:1080px}header{background:var(--card)}nav{min-height:64px}.br
 @media(max-width:660px){nav{min-height:56px;gap:7px 14px}.hero{padding:16px 0 12px}.hero h1{font-size:1.72rem}.hero p{font-size:.83rem}.studio{border-radius:14px}.workspace-bar{grid-template-columns:minmax(0,1.35fr) minmax(0,.7fr);padding:10px;gap:7px}.workspace-label{display:none}.studio .pitch-panel{margin:8px 8px 0;padding:10px 10px 11px;border-radius:10px}.instrument-readout{margin:4px auto 8px;grid-template-columns:1fr 1fr 1fr;gap:4px}.metric span{font-size:.5rem;letter-spacing:.04em}.metric strong{font-size:1.12rem}.metric small{font-size:.64rem}.note-display #detected{font-size:3.35rem}.note-display .target{font-size:.7rem;white-space:nowrap}.pitch-panel .meter{max-width:none}.pitch-labels{font-size:.49rem;padding:0 1%}.status{font-size:.75rem;margin:8px 0}.mic-action{max-width:100%}.studio .string-panel{padding:8px 8px 10px}.strings,.strings:has(.string:nth-child(7)){grid-template-columns:repeat(3,minmax(0,1fr));padding:5px;gap:5px}.strings .string{padding:5px 2px 3px}.strings .note-lock{width:44px;height:44px;font-size:1.23rem}.string-wire{height:8px}.strings .tone-button{min-height:36px}.string-label{font-size:.61rem}.string-panel .hint{font-size:.68rem}.completion{gap:8px}.reference-deck{grid-template-columns:1fr;gap:6px}.sound-controls{grid-template-columns:1fr 1fr}.studio-settings{padding:5px 10px}.hero-meta{display:none}.physical-order{display:none}.reading{margin-top:24px}}
 @media(max-width:350px){.strings{grid-template-columns:repeat(2,minmax(0,1fr))}.metric strong{font-size:1rem}.pitch-labels{font-size:.44rem}.workspace-bar{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.meter #needle{transition:none}}
+
+/* Compact hardware console: keep the complete standard-string row above fold. */
+#theme{background:var(--card);color:var(--text);border-color:var(--line)}
+.studio .pitch-panel .instrument-readout{margin:0 auto 4px}
+.studio .pitch-panel .meter{max-width:620px}
+.studio .string-panel .panel-top{min-height:26px}
+.studio .string-panel .quiet{min-height:30px}
+.studio .string-panel .hint{margin:0 0 6px}
+.studio .strings .string{gap:1px}
+.studio .strings .tone-button{min-height:44px}
+@media(min-width:900px){
+nav{min-height:60px}
+.hero{padding:16px 0 12px}
+.hero h1{font-size:clamp(1.8rem,3.5vw,2.35rem);margin:3px 0}
+.hero p{font-size:.85rem;line-height:1.45}
+.workspace-bar{padding:9px 18px;gap:12px}
+.studio .pitch-panel{margin:10px 12px 0;padding:9px 20px 10px}
+.note-display #detected{font-size:3.65rem;line-height:1}
+.studio .pitch-panel .meter{max-width:580px}
+.studio .pitch-panel .status{margin:4px 0 6px}
+.studio .pitch-panel .privacy-line{margin:4px 0 0}
+.studio .string-panel{padding:6px 12px 8px}
+.studio .strings{padding:6px}
+.studio .strings .string{padding:5px 3px 3px}
+.studio .strings .string-wire{height:10px}
+.studio .strings .note-lock{height:44px;width:44px}
+.studio .reference-deck{padding-top:7px}
+}
+@media(max-width:660px){.studio .pitch-panel .meter{max-width:100%}.studio .string-panel .quiet{min-height:36px}.studio .strings .tone-button{min-height:44px}}
