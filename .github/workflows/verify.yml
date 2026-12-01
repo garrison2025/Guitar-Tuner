@@ -25,6 +25,8 @@ jobs:
       - run: npm audit --audit-level=high
       - name: Verify release configuration matrix
         run: node scripts/release-matrix.mjs
+      - name: Verify SEO and GEO production profile
+        run: node scripts/seo-audit.mjs
       - name: Install browser test tools
         run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
       - name: Browser regression (all routes)
