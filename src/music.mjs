@@ -19,7 +19,16 @@ export function detectPitch(input,rate){
   let best=-1;for(let i=min;i<max;i++){if(d[i]<0.13){while(i+1<max&&d[i+1]<d[i])i++;best=i;break}}
   if(best<0||d[best]>0.13)return null;
   const l=d[best-1],c=d[best],r=d[best+1],den=l-2*c+r;
-  const lag=best+(den?clamp(0.5*(l-r)/den,-0.5,0.5):0), frequency=sr/lag;
+  const lag=best+(den?clamp(0.5*(l-r)/den,-0.5,0.5):0);
+  // Refine the period at the original sampling rate: coarse downsampling can
+  // bias short (high-note) periods by more than two cents.
+  const center=Math.round(lag*ds),start=Math.max(2,center-ds-2),end=center+ds+2,span=input.length-end-1;
+  if(span<64)return null;
+  const raw=[];for(let k=start;k<=end;k++){let v=0;for(let j=0;j<span;j++){const z=input[j]-input[j+k];v+=z*z}raw.push(v)}
+  let ix=1;for(let i=2;i<raw.length-1;i++)if(raw[i]<raw[ix])ix=i;
+  const a=raw[ix-1],b=raw[ix],cc=raw[ix+1],dd=a-2*b+cc;
+  const refined=start+ix+(dd?clamp(.5*(a-cc)/dd,-.5,.5):0);
+  const frequency=rate/refined;
   if(frequency<25||frequency>1000)return null;
   return {frequency,confidence:1-c,rms};
 }
