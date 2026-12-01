@@ -20,8 +20,10 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-c",
@@ -44,8 +46,10 @@ export const tunings = [
       62
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/standard",
@@ -68,8 +72,10 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/half-step-down",
@@ -92,8 +98,10 @@ export const tunings = [
       63
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-d",
@@ -116,8 +124,10 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/open-d",
@@ -140,8 +150,10 @@ export const tunings = [
       62
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-c-sharp",
@@ -164,8 +176,10 @@ export const tunings = [
       63
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/d-standard",
@@ -188,8 +202,10 @@ export const tunings = [
       62
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/b-standard",
@@ -212,8 +228,10 @@ export const tunings = [
       59
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-a",
@@ -236,8 +254,10 @@ export const tunings = [
       59
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-b",
@@ -260,8 +280,10 @@ export const tunings = [
       61
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/facgce",
@@ -284,8 +306,10 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/open-e",
@@ -308,8 +332,10 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/dadgad",
@@ -332,8 +358,10 @@ export const tunings = [
       62
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/custom-tuner",
@@ -380,8 +408,10 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/open-g",
@@ -404,8 +434,10 @@ export const tunings = [
       62
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/c-sharp-standard",
@@ -428,8 +460,10 @@ export const tunings = [
       61
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://urtuner.com/tuning/c-sharp-standard/",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/7-string-standard",
@@ -454,8 +488,10 @@ export const tunings = [
       64
     ],
     "courses": 7,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/12-string-standard",
@@ -490,8 +526,10 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/bass/6-string-standard",
@@ -514,8 +552,10 @@ export const tunings = [
       48
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/bass/drop-d",
@@ -534,8 +574,10 @@ export const tunings = [
       43
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/bass/drop-c",
@@ -554,8 +596,10 @@ export const tunings = [
       41
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/ukulele/baritone",
@@ -574,8 +618,10 @@ export const tunings = [
       64
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/ukulele/low-g",
@@ -594,8 +640,10 @@ export const tunings = [
       69
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/mandolin-tuner",
@@ -622,8 +670,10 @@ export const tunings = [
       76
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://www.proguitar.com/mandolin-tuner",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/open-f",
@@ -646,8 +696,24 @@ export const tunings = [
       65
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01",
+    "variants": [
+      {
+        "name": "CFCFAF",
+        "midi": [
+          36,
+          41,
+          48,
+          53,
+          57,
+          65
+        ],
+        "source": "https://urtuner.com/tuning/open-f/"
+      }
+    ]
   },
   {
     "route": "/bass",
@@ -666,8 +732,10 @@ export const tunings = [
       43
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/ukulele",
@@ -686,8 +754,10 @@ export const tunings = [
       69
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning",
@@ -720,8 +790,10 @@ export const tunings = [
       48
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/open-b",
@@ -744,8 +816,10 @@ export const tunings = [
       63
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-e",
@@ -768,8 +842,10 @@ export const tunings = [
       54
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/bass/half-step-down",
@@ -788,8 +864,10 @@ export const tunings = [
       42
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-g",
@@ -812,8 +890,10 @@ export const tunings = [
       57
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/7-string-drop-g",
@@ -838,8 +918,10 @@ export const tunings = [
       62
     ],
     "courses": 7,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-f-sharp",
@@ -862,8 +944,10 @@ export const tunings = [
       56
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/bass/drop-b",
@@ -882,8 +966,10 @@ export const tunings = [
       40
     ],
     "courses": 4,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/drop-g-sharp",
@@ -906,8 +992,10 @@ export const tunings = [
       58
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/double-drop-d",
@@ -930,8 +1018,10 @@ export const tunings = [
       62
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/open-d-minor",
@@ -954,8 +1044,10 @@ export const tunings = [
       62
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/tuning/7-string-drop-a",
@@ -980,8 +1072,10 @@ export const tunings = [
       64
     ],
     "courses": 7,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": true
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": true,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/bass/5-string-standard",
@@ -1002,8 +1096,10 @@ export const tunings = [
       43
     ],
     "courses": 5,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": false
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": false,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/bass/5-string-drop-a",
@@ -1024,8 +1120,10 @@ export const tunings = [
       43
     ],
     "courses": 5,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": false
+    "source": "https://guitartuner.io/tuning",
+    "indexCandidate": false,
+    "verificationStatus": "matches published note sequence; real instrument not tested",
+    "verifiedAt": "2026-12-01"
   },
   {
     "route": "/chromatic-tuner",

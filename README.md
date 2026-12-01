@@ -10,7 +10,9 @@ SITE_URL (HTTPS origin), RELEASE_READY=1 and SEO_VERIFIED=1 required for product
 ENABLE_ADS=1 requires AD_CLIENT, AD_SLOT, a separate AUDIO_ORIGIN and AD_ISOLATION_VERIFIED=1. The ad build denies microphone access on the main origin; live audio opens in a separate top-level ad-free site. AUDIO_ONLY=1 builds that origin, always noindex. Provider approval and browser security verification remain required.
 
 ## Outstanding release gates
-Independent preset/source review; US SERP and index decision verification; real microphone accuracy, noise and latency tests on Windows/macOS/iOS/Android; E2E and accessibility/performance/offline; actual advertising isolation and approval; domain, contact, indexing, rollback and monthly workflow evidence. Synthetic tests are not real-device verification. Original user-supplied commercial research data is kept out of this public repository.
+Physical verification after public-reference preset review; US SERP and index decision verification; real microphone accuracy, noise and latency tests on Windows/macOS/iOS/Android; E2E and accessibility/performance/offline; actual advertising isolation and approval; domain, contact, indexing, rollback and monthly workflow evidence. Synthetic tests are not real-device verification. The 582 selected target/auxiliary keyword-to-route mappings are included in research/keyword-targets.json; original Semrush estimates and unselected records stay in the supplied research plan, not the public repository.
 
 ## Maintenance
 GitHub Actions monthly and PR/push tests. No Codex or Workers scheduler. No automatic unreviewed production dependency changes.
+
+For monthly production checks, set the GitHub repository variable SITE_URL only after production release. Scheduled failures open or update a single maintenance issue.

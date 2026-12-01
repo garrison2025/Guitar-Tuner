@@ -27,3 +27,31 @@ jobs:
         run: node scripts/browser-test.mjs
       - name: Verify isolated audio build
         run: AUDIO_ONLY=1 npm run build && node scripts/check-build.mjs
+      - name: Check production site
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.SITE_URL != ''
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          EXPECT_COMMIT: ${{ github.sha }}
+        run: node scripts/check-live.mjs
+  report-monthly-failure:
+    needs: verify
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-24.04
+    permissions:
+      issues: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Open or update maintenance issue
+        shell: bash
+        run: |
+          title="Monthly automated site verification failed"
+          number=$(gh issue list --state open --search "$title in:title" --json number,title --jq '.[] | select(.title == "Monthly automated site verification failed") | .number' | head -n 1)
+          report="Automated verification failed: https://github.com/$GH_REPO/actions/runs/$GITHUB_RUN_ID"
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$report"
+          else
+            gh issue create --title "$title" --body "$report"
+          fi

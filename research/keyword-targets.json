@@ -1,0 +1,2916 @@
+{
+  "source": "V4.0 appendix B; selected terms and routes only (no proprietary Semrush metrics). US SERP verification outstanding.",
+  "count": 582,
+  "targets": [
+    {
+      "keyword": "std guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "website guitar tuner",
+      "route": "/",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "online music tuner",
+      "route": "/",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner microphone",
+      "route": "/",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "12 string guitar tuner",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "electric guitar online tuner",
+      "route": "/",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eadgbe guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner mic",
+      "route": "/",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "acoustic guitar tuner online free",
+      "route": "/",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning standard e",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard e tune",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner free",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner online free",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "electric tuner for electric guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online tuning device",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free online guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner free online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner with mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free tune guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "on line guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuning",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online tuner guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online tuner mic guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free guitar tuning",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune my guitar online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune your guitar online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "acoustic guitar tuner online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online guitar tuner using mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free guitar tuner online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune guitar using mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune guitar online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online electronic tuner for acoustic guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "electric guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner guitar free",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuning website",
+      "route": "/tuning",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner through mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online guitar tuner free",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner online microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner microphone guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner by microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuning online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar string tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune a guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuning guitar online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard acoustic guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online guitar tuner microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online guitar tuner with microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune acoustic guitar online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner through microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tune",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "digital guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online guitar tuner using microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner with microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner using mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner guitar with mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free guitar tuners",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online acoustic tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner online mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune my acoustic guitar online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner with mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuning mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "acoustic guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free online guitar tuner with microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar online tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune my guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online free guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner guitar online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner instrument",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuning guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free online tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuning notes",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuning microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuning free",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free online acoustic guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "acoustic guitar tuning",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner using mic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "microphone tuner guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuning guitar strings",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online electric guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune a guitar online acoustic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free acoustic guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner with microphone",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free guitar tuner online acoustic",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune guitar free",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online tuner microphone guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "electronic guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "mic guitar tuner",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "electric guitar tuner online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "acoustic guitar tuner free online",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner for free",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free online tuner guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner website",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "free tuner for guitar",
+      "route": "/",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online tuner bass",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "online electric bass tuner",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "free bass tuner online",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass guitar standard tuning",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass tuner free",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning bass guitar",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass tuning d",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb tuning bass",
+      "route": "/bass/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "cgcf bass tuning",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "online guitar and bass tuner",
+      "route": "/bass",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "bass tuning",
+      "route": "/bass",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "6 string bass guitar tuner",
+      "route": "/bass/6-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "six string bass tuning",
+      "route": "/bass/6-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "6 string bass tuner",
+      "route": "/bass/6-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "6 string bass tuners",
+      "route": "/bass/6-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune 6 string bass",
+      "route": "/bass/6-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "6 string bass guitar tuning",
+      "route": "/bass/6-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c bass tuning",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuning bass",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuner bass",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass guitar drop c tuning",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c bass",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass drop c tuning",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuning bass guitar",
+      "route": "/bass/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuner bass",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d bass tuning",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass guitar drop d",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass guitar drop d tuning",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d bass",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning bass",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d bass tuner",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass drop d",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass tuner drop d",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass drop d tuning",
+      "route": "/bass/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "custom tuner",
+      "route": "/custom-tuner",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "custom guitar tuner",
+      "route": "/custom-tuner",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "custom tuning",
+      "route": "/custom-tuner",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "custom guitar tuning",
+      "route": "/custom-tuner",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "custom tuner guitar",
+      "route": "/custom-tuner",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "mandolin tuning",
+      "route": "/mandolin-tuner",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "mandolin tuner",
+      "route": "/mandolin-tuner",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard tuning for a mandolin",
+      "route": "/mandolin-tuner",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "mandolin tuner online",
+      "route": "/mandolin-tuner",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eadg",
+      "route": "/bass",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning site",
+      "route": "/tuning",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop tunings",
+      "route": "/tuning",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open guitar tunings",
+      "route": "/tuning",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "12 string tuner",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "online 12 string guitar tuner",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "12 string guitar tuning",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner 12 string",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "12 string guitar tuner online",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuner 12 string guitar",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "12 strings guitar tuner",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune 12 string",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "12 string tuner guitar",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner online 12 string",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "12 string tuner online",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "twelve string guitar tuner",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "12 string acoustic guitar tuner",
+      "route": "/tuning/12-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a 7 string tuning",
+      "route": "/tuning/7-string-drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "7 string guitar tuning drop a",
+      "route": "/tuning/7-string-drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "7 string drop g tuning",
+      "route": "/tuning/7-string-drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g tuning 7 string",
+      "route": "/tuning/7-string-drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g 7 string tuning",
+      "route": "/tuning/7-string-drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g 7 string",
+      "route": "/tuning/7-string-drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "7 string guitar tuning",
+      "route": "/tuning/7-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "seven string guitar tuner",
+      "route": "/tuning/7-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "7 string guitar tuner",
+      "route": "/tuning/7-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "7 string tuning",
+      "route": "/tuning/7-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "7 string guitar standard tuning",
+      "route": "/tuning/7-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "seven string guitar tuning",
+      "route": "/tuning/7-string-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b standard tuner",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b standard tuning",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b standard tuning guitar",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b standard guitar tuning",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b standard",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar b standard tuning",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning b standard",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b standard tuning 6 string",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is b standard tuning",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b bass tuning",
+      "route": "/bass/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b tuning bass",
+      "route": "/bass/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b tuning on bass",
+      "route": "/bass/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step down bass tuning",
+      "route": "/bass/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "bass half step down tuning",
+      "route": "/bass/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step down tuning bass",
+      "route": "/bass/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c sharp standard tuning",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard c# tuning",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c# standard guitar tuning",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c# standard",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c# standard tuning guitar",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c sharp standard",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c sharp standard guitar tuning",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c sharp standard tuning guitar",
+      "route": "/tuning/c-sharp-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dgcfad tuner",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard tuner",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard tuning on guitar",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard tuning guitar",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard guitar tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dgcfad tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "full step down tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner full step down",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner whole step down",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d-standard tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard guitar",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "whole step down tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard d tuning guitar tuner",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "whole step tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning dgcfad",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning guitar to d standard",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dstandard tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune down whole step",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d g c f a d",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dgcfad guitar tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dgcfad",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "full step down guitar tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning a whole step down",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune down full step",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning d g c f a d",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar full step down tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard d",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning guitar full step down",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "whole step down tuning guitar",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "full step down tuning guitar",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuned down a whole step",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning full step down",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d standard guitar tuner",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning one step down",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuned down whole step",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tune down whole step",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune one step down",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard d tuning",
+      "route": "/tuning/d-standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar d standard",
+      "route": "/tuning/d-standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard d tuning guitar",
+      "route": "/tuning/d-standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner d standard",
+      "route": "/tuning/d-standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "dadgad tuner",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgad tuning",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgad guitar tuning",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgad",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgad tuning guitar",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d a d g a d",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "celtic tuning guitar",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar dadgad tuning",
+      "route": "/tuning/dadgad",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgbd tuning",
+      "route": "/tuning/double-drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "double drop d tuning",
+      "route": "/tuning/double-drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "double drop d",
+      "route": "/tuning/double-drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop double d tuning",
+      "route": "/tuning/double-drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a tuning",
+      "route": "/tuning/drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a",
+      "route": "/tuning/drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a tuning on guitar",
+      "route": "/tuning/drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a tuning guitar",
+      "route": "/tuning/drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a tuning 6 string",
+      "route": "/tuning/drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a guitar tuning",
+      "route": "/tuning/drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop a 6 string",
+      "route": "/tuning/drop-a",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning drop a",
+      "route": "/tuning/drop-a",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "drop a tuner",
+      "route": "/tuning/drop-a",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "drop b guitar tuning",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b tuning",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b tuning guitar",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner drop b",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b guitar tuner",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar drop b tuning",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b tuning 6 string",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is drop b",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b 6 string",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar drop b",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune drop b",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop b guitar",
+      "route": "/tuning/drop-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar drop b tuner",
+      "route": "/tuning/drop-b",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "drop b tuner",
+      "route": "/tuning/drop-b",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "drop c tuning",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "cgcfad tuning",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tune",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c guitar tuning",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuning guitar",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuner",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "is drop c",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuning guitar tuner",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c g c f a d tuning",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c.",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dropc",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuning tuner",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar in drop c",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c guitar",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune to drop c with a tuner",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "cgcfad guitar tuning",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner drop c",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c guitar tuner",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c online",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "cgcfad",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is drop c tuning",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning guitar to drop c",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuning online",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuning for guitar",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar drop c tuning",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner cgcfad",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuner online",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning cgcfad",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c tuner guitar",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune guitar drop c",
+      "route": "/tuning/drop-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune to drop c",
+      "route": "/tuning/drop-c",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "c#g#c#f#a#d# tuning",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c sharp tuning",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c# tuning",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner drop c#",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c sharp",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dropped c# tuning",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c# tuning guitar",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c#",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c sharp tuner",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "db ab db gb bb eb",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c sharp tuning guitar",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop c# guitar tuning",
+      "route": "/tuning/drop-c-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuner",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuner guitar",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuner online",
+      "route": "/tuning/drop-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "online drop d tuner",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning guitar",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgbe tuning",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dropped d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d guitar",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d guitar tuner",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner for drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning for guitar",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning guitar tuner",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuner guitar drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d guitar tuning",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tune",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune your guitar to drop d tuning",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning for drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d a d g b e tuning",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dropped d tuning",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune a guitar to drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgbe",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadgbe guitar tuning",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune to drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning online",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune a guitar to a drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning to drop d",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning electric guitar",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tune guitar",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "double drop d tuning guitar",
+      "route": "/tuning/double-drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop d tuning guitar acoustic",
+      "route": "/tuning/drop-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar drop d tuning",
+      "route": "/tuning/drop-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "dropped d tuning guitar",
+      "route": "/tuning/drop-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune drop d",
+      "route": "/tuning/drop-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "drop e tuner",
+      "route": "/tuning/drop-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop e tuning",
+      "route": "/tuning/drop-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop e",
+      "route": "/tuning/drop-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop e tuning 6 string",
+      "route": "/tuning/drop-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop e tuning guitar",
+      "route": "/tuning/drop-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop f# tuning 6 string",
+      "route": "/tuning/drop-f-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop f# tuning",
+      "route": "/tuning/drop-f-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning drop g",
+      "route": "/tuning/drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g tuning",
+      "route": "/tuning/drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g",
+      "route": "/tuning/drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g tuning 6 string",
+      "route": "/tuning/drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner drop g",
+      "route": "/tuning/drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g guitar tuning",
+      "route": "/tuning/drop-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g# tuning 6 string",
+      "route": "/tuning/drop-g-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g# tuning",
+      "route": "/tuning/drop-g-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "drop g#",
+      "route": "/tuning/drop-g-sharp",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "facgce tuning",
+      "route": "/tuning/facgce",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "f a c g c e",
+      "route": "/tuning/facgce",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "facgce guitar tuning",
+      "route": "/tuning/facgce",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "facgce tuner",
+      "route": "/tuning/facgce",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "facgce",
+      "route": "/tuning/facgce",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step down tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner tune down half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step down guitar tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e flat tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e flat guitar tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step down tuner",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half a step down tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning a guitar half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar half step down tuner",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e flat tuning guitar",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune down a half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb standard tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb tuning guitar",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb guitar tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step down tuning guitar",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to half step down tune",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning guitar half a step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner down half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb standard tuning guitar",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning down a half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half a step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "1 2 step down tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune guitar down half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune a guitar a half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar half step down tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "down 1/2 step tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step guitar tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half-step down tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning down 1/2 step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e flat tuner",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb standard guitar tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step tune down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning a guitar 1 2 step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step down guitar tuner",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune guitar half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune to e flat",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "1/2 step down tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "down a half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune guitar half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb tuner",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb standard",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune guitar e flat",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eb ab db gb bb eb",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is e flat tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step tuner",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune 1 2 step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune down 1/2 step guitar",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning guitar half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune guitar to e flat",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuned down half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune a guitar down a half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner e flat",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuning half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "half step tuning guitar",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "how to tune a half step down on guitar",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tune down half step",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e flat guitar tuner",
+      "route": "/tuning/half-step-down",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tune half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "half step down",
+      "route": "/tuning/half-step-down",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "eb tune",
+      "route": "/tuning/half-step-down",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "eflat tuning",
+      "route": "/tuning/half-step-down",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open b",
+      "route": "/tuning/open-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b open tuning",
+      "route": "/tuning/open-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open b tuning",
+      "route": "/tuning/open-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open b tuning guitar",
+      "route": "/tuning/open-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open b guitar tuning",
+      "route": "/tuning/open-b",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open c tuning",
+      "route": "/tuning/open-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "cgcgce tuning",
+      "route": "/tuning/open-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open c tuning guitar",
+      "route": "/tuning/open-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open c.tuning",
+      "route": "/tuning/open-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open c",
+      "route": "/tuning/open-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open c guitar tuning",
+      "route": "/tuning/open-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open c tuner",
+      "route": "/tuning/open-c",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open d tuner",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d tuner online",
+      "route": "/tuning/open-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open d tuning",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d guitar tuning",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadfad tuning",
+      "route": "/tuning/open-d-minor",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d guitar tuner",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d tuning guitar",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d open tuning",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d tuning for guitar",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadf#ad",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadfad",
+      "route": "/tuning/open-d-minor",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar open d tuning",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dadf#ad guitar tuning",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d online tuner",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "online tuner open d",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d guitar",
+      "route": "/tuning/open-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner open d",
+      "route": "/tuning/open-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open d chord tuning",
+      "route": "/tuning/open-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open d minor tuning",
+      "route": "/tuning/open-d-minor",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open d tuning online",
+      "route": "/tuning/open-d",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d minor open tuning",
+      "route": "/tuning/open-d-minor",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open e guitar tuning",
+      "route": "/tuning/open-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar open e tuning",
+      "route": "/tuning/open-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open tuning e",
+      "route": "/tuning/open-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open e tuning for guitar",
+      "route": "/tuning/open-e",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open e tuning",
+      "route": "/tuning/open-e",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open e tuning guitar",
+      "route": "/tuning/open-e",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuning in open e",
+      "route": "/tuning/open-e",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tune open e",
+      "route": "/tuning/open-e",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open e tuner",
+      "route": "/tuning/open-e",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner for open tunings",
+      "route": "/tuning",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "open f tuner",
+      "route": "/tuning/open-f",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open f tuning",
+      "route": "/tuning/open-f",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open f guitar tuning",
+      "route": "/tuning/open-f",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar open f tuning",
+      "route": "/tuning/open-f",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open f tuning guitar",
+      "route": "/tuning/open-f",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open f",
+      "route": "/tuning/open-f",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "dgdgbd tuning",
+      "route": "/tuning/open-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open g tuning guitar",
+      "route": "/tuning/open-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "open g tuner",
+      "route": "/tuning/open-g",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "e standard tuner",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "eadgbe tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eadgbe",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning standard",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning sound",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard e tuning guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "normal guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "typical guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e standard tuning guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is the standard guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is standard tuning guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard e tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar standard tuning notes",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is standard tuning on a guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "tuner e standard",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e a d g b e",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is guitar standard tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard tuning.guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuning normal",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what is the standard tuning of a guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e standard",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar normal tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e standard guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard guitar tune",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "std tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "eadgbe guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard tuning electric guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard guitar tuner",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard e tuning for guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what notes to tune a guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard tune guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard e",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "normal tuning for guitar",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar tuner hz standard",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar standard tuning",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "e std",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "guitar e a d g b e",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "what notes should a guitar be tuned to",
+      "route": "/tuning/standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard tuning guitar",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "e standard tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard tuning for guitar",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "what is standard guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard tuning guitar tuner",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard electric guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner standard tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "regular tuning guitar",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "whats standard tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard tuning guitar notes",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "regular guitar tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar normal tune",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "what is standard tuning for guitar",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard tune",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "standard tuning acoustic guitar",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar notes tuning",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "what is the standard tuning for a guitar",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "guitar tuner standard",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "electric guitar tuning standard",
+      "route": "/tuning/standard",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "ukulele tuner online",
+      "route": "/ukulele",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuning gitar ukulele",
+      "route": "/ukulele",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "g c e a ukulele",
+      "route": "/ukulele",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "ukulele tuner guitar",
+      "route": "/ukulele",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "tuner guitar ukulele",
+      "route": "/ukulele",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "baritone ukulele tuner",
+      "route": "/ukulele/baritone",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "baritone uke tuning",
+      "route": "/ukulele/baritone",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "baritone uke tuner",
+      "route": "/ukulele/baritone",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "baritone ukulele tuning",
+      "route": "/ukulele/baritone",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "online baritone uke tuner",
+      "route": "/ukulele/baritone",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "low g ukulele tuner",
+      "route": "/ukulele/low-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "low g uke tuning",
+      "route": "/ukulele/low-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "low g ukulele tuning",
+      "route": "/ukulele/low-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d g c f a d tuning",
+      "route": "/tuning/d-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "f a c g c e tuning",
+      "route": "/tuning/facgce",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "d a d g b d tuning",
+      "route": "/tuning/double-drop-d",
+      "kind": "secondary"
+    },
+    {
+      "keyword": "ukulele low g tuning",
+      "route": "/ukulele/low-g",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "beadf#b tuning",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard b tuning guitar",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "b e a d f# b tuning",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "c g c g c e tuning",
+      "route": "/tuning/open-c",
+      "kind": "primary-candidate"
+    },
+    {
+      "keyword": "standard b tuning",
+      "route": "/tuning/b-standard",
+      "kind": "primary-candidate"
+    }
+  ]
+}
