@@ -118,6 +118,15 @@ jobs:
         env:
           SITE_URL: https://guitartuningtools.com
         run: node scripts/crawler-live.mjs
+      - name: Verify live microphone and advertising security policy
+        env:
+          EXPECT_COMMIT: ${{ github.sha }}
+        run: node scripts/security-live.mjs
+      - name: Submit updated sitemap URLs to IndexNow (one-time release)
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[indexnow-submit]')
+        env:
+          EXPECT_COMMIT: ${{ github.sha }}
+        run: node scripts/indexnow-submit.mjs
       - name: Verify hostname redirects and email DNS
         if: always()
         env:

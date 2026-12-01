@@ -1,0 +1,7 @@
+# Publication acceptance
+- 45 existing product routes, 49 canonical sitemap URLs; no extra product pages or paid services.
+- 41 public search evidence links updated to task-specific results, not a US geo-controlled rank report. US positions intentionally blank. A competitor's tuning name does not establish identical octave variants.
+- IndexNow: https://www.indexnow.org/documentation?hl=en . Public verification key is not a secret. One-time submission after deployment using GitHub Actions, store returned HTTP status as artifact. 200 accepted, 202 pending key validation; neither means indexed. Google Search Console and Bing property ownership verified via platform notices; dashboard sitemap submission not established.
+- Security: live headers and markup on 45 tools checked; if ads enabled, require separate ad-free audio origin and verify both live profiles. Ads remain disabled until approved account, certified CMP and independent audio deployment are actually verified. Static tests cannot certify CMP or capture physical audio.
+- Public repository README links to the actual website; first-party discovery link, not an independently earned endorsement. Third-party directory submission requires actual form acceptance.
+- Physical instruments and real-device microphone testing, Cloudflare dashboard rollback, and authenticated sitemap dashboards remain external gates. Owner deferred mailbox receipt and www/pages.dev redirects.
