@@ -398,7 +398,8 @@ export const tunings = [
       64
     ],
     "courses": 6,
-    "source": "V4.0 section 3; proposed preset, independent source review pending",
+    "source": "https://tunestand.com/tuner",
+    "verifiedAt": "2026-12-01",
     "indexCandidate": true
   },
   {
@@ -1147,7 +1148,7 @@ export const tunings = [
     ],
     "courses": 5,
     "source": "https://guitartuner.io/tuning/5-string-bass-standard",
-    "indexCandidate": false,
+    "indexCandidate": true,
     "verificationStatus": "matches published note sequence; real instrument not tested",
     "verifiedAt": "2026-12-01",
     "guide": "Extend EADG downward with B0. Unlike six-string bass, there is no high C3."
@@ -1172,7 +1173,7 @@ export const tunings = [
     ],
     "courses": 5,
     "source": "https://guitartuner.io/tuning/5-string-bass-drop-a",
-    "indexCandidate": false,
+    "indexCandidate": true,
     "verificationStatus": "matches published note sequence; real instrument not tested",
     "verifiedAt": "2026-12-01",
     "guide": "Lower B0 to A0, keeping E1 A1 D2 G2 unchanged. A0 and A1 are different octaves."
@@ -1185,6 +1186,6 @@ export const tunings = [
     "midi": [],
     "courses": 0,
     "source": "V4.0 section 3; proposed preset, independent source review pending",
-    "indexCandidate": false
+    "indexCandidate": true
   }
 ];

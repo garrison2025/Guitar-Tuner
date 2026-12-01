@@ -6,7 +6,7 @@ Node 22: npm ci; npm run check; npm run preview.
 Cloudflare Pages: main / npm run build / dist / Node 22. Default is a noindex ad-free preview.
 
 ## Release
-SITE_URL (HTTPS origin), RELEASE_READY=1 and SEO_VERIFIED=1 required for production indexing. Three weak-evidence routes remain noindex. No placeholder domain.
+SITE_URL (HTTPS origin), RELEASE_READY=1 and SEO_VERIFIED=1 required for production indexing. All 45 existing product routes are eligible for indexing in the release profile, with 49 sitemap entries including four policy pages. This does not guarantee actual search indexing. No placeholder domain.
 ENABLE_ADS=1 requires AD_CLIENT, AD_SLOT, a separate AUDIO_ORIGIN and AD_ISOLATION_VERIFIED=1. The ad build denies microphone access on the main origin; live audio opens in a separate top-level ad-free site. AUDIO_ONLY=1 builds that origin, always noindex. Provider approval and browser security verification remain required.
 
 ## Outstanding release gates
