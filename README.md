@@ -16,3 +16,6 @@ Physical verification after public-reference preset review; US SERP and index de
 GitHub Actions monthly and PR/push tests. No Codex or Workers scheduler. No automatic unreviewed production dependency changes.
 
 For monthly production checks, set the GitHub repository variable SITE_URL only after production release. Scheduled failures open or update a single maintenance issue.
+
+## Final engineering checks
+The release matrix tests preview, index-enabled, advertising and isolated audio builds with synthetic domains and identifiers, rejects unsafe configurations, validates local links, IDs, sitemap and the 582 keyword mappings, then restores a noindex preview. Local preview applies generated `_headers` and redirects so browser regression exercises the same declared policies. Browser tests cover offline tuning and reference audio. These checks do not establish approval from an ad network, real-device accuracy, search performance, or an actual Cloudflare deployment.
