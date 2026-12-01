@@ -64,7 +64,7 @@ if(!audioOnly){
 }else{
  await page('/audio',shell({...tunings[0],route:'/audio',title:'Ad-free microphone tuner'},'<h1 id="tool-title">Microphone tuner</h1>'+tool(tunings[0],true),false,false,true));
  await page('/',shell({...tunings[0],title:'Private audio tools'},'<h1>Private microphone tuner</h1><p>'+link('/audio/','Open the tuner')+'</p>',false,false));
- await write('404.html','<!doctype html><title>Not found</title><p>Not found</p>');
+ await write('404.html',shell({...tunings[0],route:'/404',title:'Page not found'},'<h1>Page not found</h1><p>'+link('/audio/','Open the private microphone tuner')+'</p>'));
 }
 await write('robots.txt','User-agent: *\n'+(release?'Allow: /\nSitemap: '+site+'/sitemap.xml\n':'Disallow: /\n'));
 const csp=ads?"default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com; object-src 'none'; base-uri 'none'; frame-ancestors 'none'":"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'";
