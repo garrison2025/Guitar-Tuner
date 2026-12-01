@@ -7,7 +7,7 @@ export const cents=(f,target)=>1200*Math.log2(f/target);
 export const tension=d=>2**(d/6);
 export function note(m,flat=false){const names=flat?["C","Db","D","Eb","E","F","Gb","G","Ab","A","Bb","B"]:["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];m=Math.round(m);return names[((m%12)+12)%12]+(Math.floor(m/12)-1)}
 export function validNotes(a){return Array.isArray(a)&&a.length>=4&&a.length<=12&&a.every(x=>Number.isInteger(x)&&x>=21&&x<=76)}
-export function detectPitch(input,rate){
+function yinPitch(input,rate){
   // Downsample by averaging before YIN; fixed comparison length avoids lag bias.
   const ds=Math.max(1,Math.floor(rate/12000)), sr=rate/ds, n=Math.floor(input.length/ds);
   if(n<700)return null;
@@ -36,6 +36,64 @@ export function detectPitch(input,rate){
   // This deliberately falls back to reference tones for missing-fundamental signals.
   let re=0,im=0,weight=0;for(let i=0;i<n;i++){const w=.5-.5*Math.cos(2*Math.PI*i/(n-1)),p=2*Math.PI*frequency*i/sr;re+=w*x[i]*Math.cos(p);im+=w*x[i]*Math.sin(p);weight+=w}const fundamental=2*Math.hypot(re,im)/weight;if(fundamental<rms*.12)return null;
   return {frequency,confidence:1-c,rms};
+}
+
+/* Independent harmonic evidence is consulted only on ambiguous YIN frames.
+   This distinguishes a weak true fundamental from an unrelated low-frequency rumble. */
+function harmonicSpectrum(input,rate){
+ const ds=Math.max(1,Math.floor(rate/12000)),sr=rate/ds,n=Math.floor(input.length/ds);
+ let N=1;while(N<n*4)N*=2;
+ const re=new Float64Array(N),im=new Float64Array(N);let energy=0,weight=0,mean=0;
+ for(let i=0;i<n;i++){let v=0;for(let j=0;j<ds;j++)v+=input[i*ds+j];re[i]=v/ds;mean+=re[i]}mean/=n;
+ for(let i=0;i<n;i++){const v=re[i]-mean,w=.5-.5*Math.cos(2*Math.PI*i/(n-1));energy+=v*v;weight+=w;re[i]=v*w}
+ for(let i=1,j=0;i<N;i++){let bit=N>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;if(i<j)[re[i],re[j]]=[re[j],re[i]]}
+ for(let len=2;len<=N;len*=2){const angle=-2*Math.PI/len,cr=Math.cos(angle),ci=Math.sin(angle);
+  for(let i=0;i<N;i+=len){let wr=1,wi=0;for(let k=0;k<len/2;k++){const a=i+k,b=a+len/2,r=re[b]*wr-im[b]*wi,t=re[b]*wi+im[b]*wr;re[b]=re[a]-r;im[b]=im[a]-t;re[a]+=r;im[a]+=t;const nr=wr*cr-wi*ci;wi=wr*ci+wi*cr;wr=nr}}}
+ const mag=new Float64Array(N/2);for(let i=0;i<mag.length;i++)mag[i]=2*Math.hypot(re[i],im[i])/weight;
+ const peaks=[];for(let i=Math.max(2,Math.floor(20*N/sr));i<Math.min(mag.length-1,Math.ceil(4800*N/sr));i++){if(mag[i]<=mag[i-1]||mag[i]<=mag[i+1])continue;const a=mag[i-1],b=mag[i],c=mag[i+1],d=a-2*b+c,z=d?clamp(.5*(a-c)/d,-.5,.5):0;peaks.push({f:(i+z)*sr/N,a:b-.25*(a-c)*z})}
+ const near=(f)=>{const tol=Math.max(1.25,f*.009);let q=null;for(const x of peaks)if(Math.abs(x.f-f)<=tol&&(!q||x.a>q.a))q=x;return q||{f,a:0}};
+ return {near,peaks,rms:Math.sqrt(energy/n)};
+}
+function highpass(input,rate,cutoff){
+ // Two cascaded Butterworth sections, applied to a temporary QA-sized frame;
+ // no change to the original captured samples or to the public low-bass range.
+ const w=2*Math.PI*cutoff/rate,cs=Math.cos(w),sn=Math.sin(w),alpha=sn/Math.SQRT2,a0=1+alpha;
+ const b0=(1+cs)/(2*a0),b1=-(1+cs)/a0,b2=b0,a1=-2*cs/a0,a2=(1-alpha)/a0;
+ let x=input;for(let stage=0;stage<2;stage++){const y=new Float32Array(input.length);let z1=0,z2=0;
+ for(let i=0;i<x.length;i++){const v=x[i],out=b0*v+z1;z1=b1*v-a1*out+z2;z2=b2*v-a2*out;y[i]=out}x=y}
+ return x;
+}
+export function detectPitch(input,rate){
+ const p=yinPitch(input,rate);
+ if(p&&p.confidence>=.985)return p;
+ if(!Number.isFinite(rate)||rate<=0||input.length<1024)return p;
+ const s=harmonicSpectrum(input,rate);if(s.rms<.003)return null;
+ if(p){
+  const f=p.frequency,base=s.near(f),half=s.near(f/2),odd=s.near(f*1.5),fifth=s.near(f*2.5);
+  // A decaying string may have a stronger second harmonic than its fundamental.
+  // Require both a real lower spectral peak and an odd harmonic before lowering.
+  if(supportedPitch(f/2)&&base.a>0&&half.a>=base.a*.09&&half.a>=s.rms*.10&&Math.max(odd.a,fifth.a)>=base.a*.045){
+   return {...p,frequency:f/2};
+  }
+  const up=s.near(f*2),four=s.near(f*4),three=s.near(f*3),five=s.near(f*5),six=s.near(f*6),even=Math.max(up.a,four.a,six.a);
+  // When the even harmonic series dominates and odd evidence is absent,
+  // refuse an ambiguous low-octave reading rather than falsely showing in tune.
+  if(supportedPitch(f*2)&&up.a>=s.rms*.25&&Math.max(four.a,six.a)>=up.a*.30&&base.a<even*.58&&Math.max(three.a,five.a)<even*.17){
+   const q=yinPitch(highpass(input,rate,Math.max(24,f*1.40)),rate);
+   if(q&&q.confidence>=.88&&Math.abs(cents(q.frequency,up.f))<35)return {...q,rms:p.rms};
+   return null;
+  }
+  if(p.confidence>=.88)return p;
+ }
+ // Recover a weak higher string only when independently visible harmonics
+ // and a filtered time-domain period agree. Noise alone is not sufficient.
+ const candidates=s.peaks.filter(x=>x.f>=65&&x.f<=MAX_PITCH_HZ&&x.a>=s.rms*.36).sort((a,b)=>b.a-a.a).slice(0,5);
+ for(const x of candidates){
+  if(Math.max(s.near(x.f*2).a,s.near(x.f*3).a)<x.a*.12)continue;
+  const q=yinPitch(highpass(input,rate,x.f*.58),rate);
+  if(q&&q.confidence>=.88&&Math.abs(cents(q.frequency,x.f))<35)return {...q,rms:s.rms};
+ }
+ return p;
 }
 
 export function parseTunerConfig(raw,custom=false){
