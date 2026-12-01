@@ -1,0 +1,8 @@
+export const crawlers=["Googlebot","bingbot","OAI-SearchBot","ChatGPT-User","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Applebot","DuckDuckBot"];
+export function allowed(text,agent,path='/'){
+ const groups=[];let g=null,hasRules=false;
+ for(const raw of text.split(/\r?\n/)){const line=raw.split('#')[0].trim();const m=line.match(/^([^:]+):\s*(.*)$/);if(!m)continue;const k=m[1].toLowerCase().trim(),v=m[2].trim();
+ if(k==='user-agent'){if(!g||hasRules){g={agents:[],rules:[]};groups.push(g);hasRules=false}g.agents.push(v.toLowerCase())}else if(g&&['allow','disallow'].includes(k)){hasRules=true;if(v)g.rules.push({allow:k==='allow',pattern:v})}}
+ const ua=agent.toLowerCase(),matches=groups.map(g=>({g,n:Math.max(-1,...g.agents.map(a=>a==='*'?0:ua.includes(a)?a.length:-1))}));const max=Math.max(-1,...matches.map(x=>x.n));if(max<0)return true;const rules=matches.filter(x=>x.n===max).flatMap(x=>x.g.rules).filter(r=>{const end=r.pattern.endsWith('$'),p=end?r.pattern.slice(0,-1):r.pattern;const escaped=p.split('*').map(x=>[...x].map(c=>'\\^$.*+?()[]{}|'.includes(c)?'\\'+c:c).join('')).join('.*');return new RegExp('^'+escaped+(end?'$':'')).test(path)}).sort((a,b)=>b.pattern.replace(/[*$]/g,'').length-a.pattern.replace(/[*$]/g,'').length||Number(b.allow)-Number(a.allow));return rules[0]?.allow??true
+}
+export function hasContact(html,email){if(html.includes('mailto:'+email))return true;for(const m of html.matchAll(/(?:data-cfemail=["']|\/cdn-cgi\/l\/email-protection#)([0-9a-f]{4,})/gi)){const hex=m[1];if(hex.length%2)continue;const key=parseInt(hex.slice(0,2),16);let decoded='';for(let i=2;i<hex.length;i+=2)decoded+=String.fromCharCode(parseInt(hex.slice(i,i+2),16)^key);if(decoded===email)return true}return false}

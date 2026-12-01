@@ -44,6 +44,11 @@ jobs:
         run: node scripts/cache-update-test.mjs
       - name: Verify isolated audio build
         run: AUDIO_ONLY=1 npm run build && node scripts/check-build.mjs
+      - name: Check live crawler access (monthly/manual)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          SITE_URL: https://guitartuningtools.com
+        run: node scripts/crawler-live.mjs
       - name: Check production site
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
@@ -59,7 +64,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci && npm run build
+      - run: npm ci && SITE_URL=https://guitartuningtools.com RELEASE_READY=1 SEO_VERIFIED=1 CONTACT_EMAIL=contact@guitartuningtools.com npm run build
       - run: npm install --no-save --package-lock=false playwright@1.58.2 lighthouse@12
       - run: npx playwright install --with-deps chromium
       - run: node scripts/quality-lab.mjs
@@ -84,6 +89,11 @@ jobs:
           BINDING_ONLY: '1'
           EXPECT_COMMIT: ${{ github.event.pull_request.base.sha }}
         run: node scripts/check-live.mjs
+      - name: Diagnose live crawler access before release
+        env:
+          SITE_URL: https://guitartuningtools.com
+          REPORT_ONLY: '1'
+        run: node scripts/crawler-live.mjs
   production-deployment-probe:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
@@ -104,6 +114,11 @@ jobs:
             if [ "$attempt" -lt 4 ]; then sleep 20; fi
           done
           exit 1
+      - name: Verify search and AI crawler HTTP access
+        if: always()
+        env:
+          SITE_URL: https://guitartuningtools.com
+        run: node scripts/crawler-live.mjs
   report-monthly-failure:
     needs: [verify, quality-lab]
     if: failure() && github.event_name == 'schedule'
