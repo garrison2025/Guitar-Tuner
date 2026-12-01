@@ -47,6 +47,24 @@ jobs:
           PREVIEW_ONLY: ${{ vars.SITE_URL == '' && '1' || '0' }}
           EXPECT_COMMIT: ${{ github.sha }}
         run: node scripts/check-live.mjs
+  quality-lab:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci && npm run build
+      - run: npm install --no-save --package-lock=false playwright@1.58.2 lighthouse@12
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/quality-lab.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-reports
+          path: quality-reports/
+          if-no-files-found: ignore
   preview-deployment-probe:
     if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && vars.SITE_URL == ''
     runs-on: ubuntu-24.04
