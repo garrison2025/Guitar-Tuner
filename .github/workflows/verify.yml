@@ -47,8 +47,8 @@ jobs:
       - name: Check production site
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://guitar-tuner-e5e.pages.dev' }}
-          PREVIEW_ONLY: ${{ vars.SITE_URL == '' && '1' || '0' }}
+          SITE_URL: https://guitartuningtools.com
+          EXPECT_CONTACT: contact@guitartuningtools.com
           EXPECT_COMMIT: ${{ github.sha }}
         run: node scripts/check-live.mjs
   quality-lab:
@@ -69,8 +69,23 @@ jobs:
           name: quality-reports
           path: quality-reports/
           if-no-files-found: ignore
-  preview-deployment-probe:
-    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && vars.SITE_URL == ''
+  domain-binding-probe:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify current HTTPS binding
+        env:
+          SITE_URL: https://guitartuningtools.com
+          BINDING_ONLY: '1'
+          EXPECT_COMMIT: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/check-live.mjs
+  production-deployment-probe:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
@@ -78,10 +93,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify actual preview deployment
+      - name: Verify actual custom-domain production deployment
         env:
-          SITE_URL: https://guitar-tuner-e5e.pages.dev
-          PREVIEW_ONLY: '1'
+          SITE_URL: https://guitartuningtools.com
+          EXPECT_CONTACT: contact@guitartuningtools.com
           EXPECT_COMMIT: ${{ github.sha }}
         run: |
           for attempt in 1 2 3 4; do
@@ -90,7 +105,7 @@ jobs:
           done
           exit 1
   report-monthly-failure:
-    needs: verify
+    needs: [verify, quality-lab]
     if: failure() && github.event_name == 'schedule'
     runs-on: ubuntu-24.04
     permissions:
