@@ -739,7 +739,17 @@ export const tunings = [
         "source": "https://urtuner.com/tuning/open-f/"
       }
     ],
-    "guide": "FACFCF and the CFCFAF variant both spell F major, but use different physical pitches. Check the selected variant before tightening."
+    "guide": "FACFCF and the CFCFAF variant both spell F major, but use different physical pitches. Check the selected variant before tightening.",
+    "alternateMidi": [
+      36,
+      41,
+      48,
+      53,
+      57,
+      65
+    ],
+    "alternateSource": "https://urtuner.com/tuning/open-f/",
+    "alternateSource2": "https://gtdb.org/guitar-tuner/cfcfaf"
   },
   {
     "route": "/bass",
