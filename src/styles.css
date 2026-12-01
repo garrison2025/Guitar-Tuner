@@ -6,3 +6,8 @@
 @media(max-width:350px){.strings{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.sound-controls{grid-template-columns:1fr}.brand{width:auto}.workspace-bar{grid-template-columns:1fr}.hero h1{font-size:1.6rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media print{nav,.studio,footer,button,.related,#custom-actions,#comparison-panel,#custom-panel{display:none!important}body{color:#000;background:white}.panel{background:white;color:#000;border:none}.reading{max-width:none}.reading p,.reading small,th{color:#333}.wrap{max-width:none}#detail-panel details{display:block}#detail-panel details>summary{display:none}}
+
+/* Keep the most important action at a predictable height independent of string count. */
+.tool{align-items:start}.pitch-panel{min-height:0}.mic-action,.live-link{margin-top:2px}.trace-wrap{margin:12px 0 0}.pitch-panel .privacy-line{margin-bottom:3px}.pitch-panel .meter{max-width:310px}.string .note-lock{min-height:42px}.string .tone-button{min-height:44px}.string-panel .completion{margin:8px 0 10px}.studio .workspace-label{min-width:0}
+@media(min-width:1000px){.strings{grid-template-columns:repeat(3,minmax(0,1fr))}.string{padding:6px}.string-panel .hint{margin-bottom:8px}.hero{padding:20px 0 17px}}
+@media(max-width:660px){.pitch-panel .meter{max-width:250px}.trace-wrap{display:none}.mic-action{margin-top:0}}
