@@ -14,3 +14,5 @@ Ads require real ad account approval and verified certified CMP (Google Privacy 
 
 ## Rollback
 Local browser cache regression exercises two build snapshots and reverse transition. It does not roll back Cloudflare. Cloudflare Pages > guitar-tuner > Deployments > previous successful production deployment > Rollback to this deployment. Verify version.json and all 45 routes, then restore latest good deployment and reverify. https://developers.cloudflare.com/pages/configuration/rollbacks/ . Do not perform a production rollback without access to deployment history. Versioned static asset folders and cache snapshots prevent mixing updated code with old cached HTML; updated workers wait for old tabs to close. No new recurring scheduler.
+
+Default appearance: Dark for first-time visits regardless of OS preference; explicit local light/dark choice persists. Initial theme script and browser chrome colors match. No theme-related change to routes or indexing scope.

@@ -1,1 +1,1 @@
-(()=>{let theme;try{theme=JSON.parse(localStorage.getItem('theme'))}catch{}if(theme!=='dark'&&theme!=='light')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.classList.toggle('light',theme==='light')})();
+(()=>{let theme;try{theme=JSON.parse(localStorage.getItem('theme'))}catch{}if(theme!=='light')theme='dark';document.documentElement.classList.toggle('light',theme==='light');document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='light'?'#f7f6f2':'#14191b')})();
