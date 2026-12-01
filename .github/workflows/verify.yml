@@ -13,8 +13,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
           cache: npm
@@ -33,7 +33,7 @@ jobs:
         run: node scripts/browser-test.mjs
       - name: Upload UI screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: ui-screenshots
           path: ui-screenshots/
@@ -44,19 +44,30 @@ jobs:
         run: node scripts/cache-update-test.mjs
       - name: Verify isolated audio build
         run: AUDIO_ONLY=1 npm run build && node scripts/check-build.mjs
+  cross-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: npm ci && npm run build
+      - run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps firefox webkit
+      - run: node scripts/cross-browser.mjs
   quality-lab:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - run: npm ci && SITE_URL=https://guitartuningtools.com RELEASE_READY=1 SEO_VERIFIED=1 CONTACT_EMAIL=contact@guitartuningtools.com npm run build
       - run: npm install --no-save --package-lock=false playwright@1.58.2 lighthouse@12
       - run: npx playwright install --with-deps chromium
       - run: node scripts/quality-lab.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: quality-reports
@@ -67,8 +78,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - name: Verify current HTTPS binding
@@ -87,8 +98,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - name: Verify actual custom-domain production deployment
@@ -109,15 +120,17 @@ jobs:
         run: node scripts/crawler-live.mjs
       - name: Verify hostname redirects and email DNS
         if: always()
+        env:
+          STRICT_ALIAS: ${{ github.event_name == 'schedule' && '1' || '0' }}
         run: node scripts/domain-live.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: publication-reports
           path: publication-reports/
           if-no-files-found: ignore
   report-monthly-failure:
-    needs: [verify, quality-lab, production-deployment-probe]
+    needs: [verify, quality-lab, cross-browser, production-deployment-probe]
     if: failure() && github.event_name == 'schedule'
     runs-on: ubuntu-24.04
     permissions:
