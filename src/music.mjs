@@ -40,13 +40,13 @@ export function detectPitch(input,rate){
 
 export function parseTunerConfig(raw,custom=false){
  if(!raw)return null;if(raw.length>512)return false;
- const q=new URLSearchParams(raw),keys=['notes','a4','capo','tone','variant','left','flat','mode','selected'];
+ const q=new URLSearchParams(raw),keys=['notes','a4','capo','tone','variant','left','flat','mode','selected','speed','volume','loop'];
  if([...q.keys()].some(k=>!keys.includes(k)||q.getAll(k).length!==1))return false;
  const o={};if(q.has('notes')){const s=q.get('notes');if(!custom||!/^\d{1,2}(,\d{1,2}){3,11}$/.test(s))return false;o.notes=s.split(',').map(Number);if(!validNotes(o.notes))return false}
- for(const [k,min,max,integer] of [['a4',415,466,false],['capo',0,12,true],['selected',0,11,true]])if(q.has(k)){const s=q.get(k),v=Number(s);if(!/^\d+(?:\.\d+)?$/.test(s)||!Number.isFinite(v)||v<min||v>max||(integer&&!Number.isInteger(v)))return false;o[k]=v}
- for(const [k,values] of [['tone',['pure','guitar','piano']],['variant',['main','alternate']],['mode',['auto','manual','chromatic']],['left',['0','1']],['flat',['0','1']]])if(q.has(k)){const v=q.get(k);if(!values.includes(v))return false;o[k]=['left','flat'].includes(k)?v==='1':v}
+ for(const [k,min,max,integer] of [['a4',415,466,false],['capo',0,12,true],['selected',0,11,true],['volume',.05,1,false]])if(q.has(k)){const s=q.get(k),v=Number(s);if(!/^\d+(?:\.\d+)?$/.test(s)||!Number.isFinite(v)||v<min||v>max||(integer&&!Number.isInteger(v)))return false;o[k]=v}
+ for(const [k,values] of [['tone',['pure','guitar','piano']],['variant',['main','alternate']],['mode',['auto','manual','chromatic']],['left',['0','1']],['flat',['0','1']],['speed',['0.8','1.5','2.5']],['loop',['0','1']]])if(q.has(k)){const v=q.get(k);if(!values.includes(v))return false;o[k]=['left','flat','loop'].includes(k)?v==='1':v}
  return o;
 }
-export function encodeTunerConfig(o,custom=false){const q=new URLSearchParams();if(custom&&validNotes(o.notes))q.set('notes',o.notes.join(','));for(const k of ['a4','capo','tone','variant','mode','selected'])if(o[k]!==undefined)q.set(k,String(o[k]));for(const k of ['left','flat'])if(typeof o[k]==='boolean')q.set(k,o[k]?'1':'0');return q.toString()}
+export function encodeTunerConfig(o,custom=false){const q=new URLSearchParams();if(custom&&validNotes(o.notes))q.set('notes',o.notes.join(','));for(const k of ['a4','capo','tone','variant','mode','selected','speed','volume'])if(o[k]!==undefined)q.set(k,String(o[k]));for(const k of ['left','flat','loop'])if(typeof o[k]==='boolean')q.set(k,o[k]?'1':'0');return q.toString()}
 export function tuningFamily(t){if(t.instrument==='custom'||t.instrument==='chromatic')return 'other';if(t.route.includes('drop-'))return 'drop';if(t.route.includes('open-'))return 'open';if(/dadgad|facgce/.test(t.route))return 'modal';return 'standard'}
 export function tuningSearchText(t){const strip=s=>s.replace(/\d+$/,'');return [t.title,t.instrument,t.notes.join(' '),t.notes.map(strip).join(''),(t.alternateMidi||[]).map(m=>strip(note(m))).join(''),t.midi.map(m=>strip(note(m,true))).join(''),t.midi.map(m=>strip(note(m))).join(''),t.route.replaceAll('/',' ').replaceAll('-',' '),t.route.includes('half-step-down')?'Eb E flat half step down':t.route.includes('d-standard')?'whole step down full step down':t.route.includes('drop-c-sharp')?'drop db drop c sharp':t.route.includes('open-d-minor')?'open dm dadfad':''].join(' ')}
