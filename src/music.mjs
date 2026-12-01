@@ -30,5 +30,8 @@ export function detectPitch(input,rate){
   const refined=start+ix+(dd?clamp(.5*(a-cc)/dd,-.5,.5):0);
   const frequency=rate/refined;
   if(frequency<25||frequency>1000)return null;
+  // Reject apparent periodicity when no meaningful energy exists at the candidate fundamental.
+  // This deliberately falls back to reference tones for missing-fundamental signals.
+  let re=0,im=0,weight=0;for(let i=0;i<n;i++){const w=.5-.5*Math.cos(2*Math.PI*i/(n-1)),p=2*Math.PI*frequency*i/sr;re+=w*x[i]*Math.cos(p);im+=w*x[i]*Math.sin(p);weight+=w}const fundamental=2*Math.hypot(re,im)/weight;if(fundamental<rms*.12)return null;
   return {frequency,confidence:1-c,rms};
 }
