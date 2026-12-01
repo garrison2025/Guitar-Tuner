@@ -1,0 +1,1 @@
+(()=>{let theme;try{theme=JSON.parse(localStorage.getItem('theme'))}catch{}if(theme!=='dark'&&theme!=='light')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.classList.toggle('light',theme==='light')})();
