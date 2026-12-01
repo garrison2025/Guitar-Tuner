@@ -38,6 +38,8 @@ jobs:
           if-no-files-found: ignore
       - name: Test microphone isolation in two local origins
         run: node scripts/isolation-test.mjs
+      - name: Browser cache update and rollback regression
+        run: node scripts/cache-update-test.mjs
       - name: Verify isolated audio build
         run: AUDIO_ONLY=1 npm run build && node scripts/check-build.mjs
       - name: Check production site
