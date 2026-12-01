@@ -15,6 +15,7 @@ ENABLE_ADS=1 requires AD_CLIENT, AD_SLOT, a separate AUDIO_ORIGIN and AD_ISOLATI
 Physical verification after public-reference preset review; US SERP and index decision verification; real microphone accuracy, noise and latency tests on Windows/macOS/iOS/Android; E2E and accessibility/performance/offline; actual advertising isolation and approval; domain, contact, indexing, rollback and monthly workflow evidence. Synthetic tests are not real-device verification. The 582 selected target/auxiliary keyword-to-route mappings are included in research/keyword-targets.json; original Semrush estimates and unselected records stay in the supplied research plan, not the public repository.
 
 ## Maintenance
+QA-only tools live under `qa/`; the public build stays dependency-free. Full QA dependency audit is separate from the runtime audit. See `docs/remaining-release-gates-20261201.md` for external gate evidence.
 IndexNow public ownership key is deployed only on the released canonical host. A one-time tagged merge submits the 49 canonical URLs after the live commit is verified; no monthly resubmission of unchanged URLs. IndexNow acceptance is not Google sitemap submission or a guarantee of indexing.
 GitHub Actions monthly and PR/push tests. No Codex or Workers scheduler. No automatic unreviewed production dependency changes.
 

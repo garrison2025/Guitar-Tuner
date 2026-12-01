@@ -27,8 +27,13 @@ jobs:
         run: node scripts/release-matrix.mjs
       - name: Verify SEO and GEO production profile
         run: node scripts/seo-audit.mjs
-      - name: Install browser test tools
-        run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
+      - name: Install isolated QA dependencies and audit full tree
+        run: |
+          npm ci --prefix qa --ignore-scripts
+          npm audit --prefix qa --include=dev --audit-level=high
+          ln -s "$PWD/qa/node_modules" node_modules
+      - name: Install Chromium
+        run: ./node_modules/.bin/playwright install --with-deps chromium
       - name: Browser regression (all routes)
         run: node scripts/browser-test.mjs
       - name: Upload UI screenshots
@@ -53,7 +58,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci && npm run build
-      - run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps firefox webkit
+      - name: Install isolated QA dependencies and audit full tree
+        run: |
+          npm ci --prefix qa --ignore-scripts
+          npm audit --prefix qa --include=dev --audit-level=high
+          ln -s "$PWD/qa/node_modules" node_modules
+      - run: ./node_modules/.bin/playwright install --with-deps firefox webkit
       - run: node scripts/cross-browser.mjs
   quality-lab:
     runs-on: ubuntu-24.04
@@ -64,8 +74,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci && SITE_URL=https://guitartuningtools.com RELEASE_READY=1 SEO_VERIFIED=1 CONTACT_EMAIL=contact@guitartuningtools.com npm run build
-      - run: npm install --no-save --package-lock=false playwright@1.58.2 lighthouse@12
-      - run: npx playwright install --with-deps chromium
+      - name: Install isolated QA dependencies and audit full tree
+        run: |
+          npm ci --prefix qa --ignore-scripts
+          npm audit --prefix qa --include=dev --audit-level=high
+          ln -s "$PWD/qa/node_modules" node_modules
+      - run: ./node_modules/.bin/playwright install --with-deps chromium
       - run: node scripts/quality-lab.mjs
       - uses: actions/upload-artifact@v6
         if: always()
