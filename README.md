@@ -19,3 +19,6 @@ For monthly production checks, set the GitHub repository variable SITE_URL only 
 
 ## Final engineering checks
 The release matrix tests preview, index-enabled, advertising and isolated audio builds with synthetic domains and identifiers, rejects unsafe configurations, validates local links, IDs, sitemap and the 582 keyword mappings, then restores a noindex preview. Local preview applies generated `_headers` and redirects so browser regression exercises the same declared policies. Browser tests cover offline tuning and reference audio. These checks do not establish approval from an ad network, real-device accuracy, search performance, or an actual Cloudflare deployment.
+
+## Launch configuration
+Optional CONTACT_EMAIL is rendered on About and Privacy. Use a verified owned HTTPS origin as SITE_URL, RELEASE_READY=1, SEO_VERIFIED=1 only after owner confirmation. Set the same SITE_URL in GitHub repository variables for monthly live checks. Keep ENABLE_ADS unset until provider approval and actual isolated-origin verification. Push/manual preview probe verifies Cloudflare against main independently of local tests. See docs/launch-checklist.md.

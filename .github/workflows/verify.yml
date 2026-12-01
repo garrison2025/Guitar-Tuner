@@ -34,6 +34,8 @@ jobs:
           name: ui-screenshots
           path: ui-screenshots/
           if-no-files-found: ignore
+      - name: Test microphone isolation in two local origins
+        run: node scripts/isolation-test.mjs
       - name: Verify isolated audio build
         run: AUDIO_ONLY=1 npm run build && node scripts/check-build.mjs
       - name: Check production site
@@ -42,6 +44,26 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           EXPECT_COMMIT: ${{ github.sha }}
         run: node scripts/check-live.mjs
+  preview-deployment-probe:
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && vars.SITE_URL == ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify actual preview deployment
+        env:
+          SITE_URL: https://guitar-tuner-e5e.pages.dev
+          PREVIEW_ONLY: '1'
+          EXPECT_COMMIT: ${{ github.sha }}
+        run: |
+          for attempt in 1 2 3 4; do
+            if node scripts/check-live.mjs; then exit 0; fi
+            if [ "$attempt" -lt 4 ]; then sleep 20; fi
+          done
+          exit 1
   report-monthly-failure:
     needs: verify
     if: failure() && github.event_name == 'schedule'
