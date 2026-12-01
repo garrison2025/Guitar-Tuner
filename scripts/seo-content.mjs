@@ -1,5 +1,5 @@
 import {hz,tuningFamily} from '../src/music.mjs';
-export const fixed=t=>t.midi.length>0&&t.instrument!=='custom';
+export const fixed=t=>(t.midi?.length||0)>0&&t.instrument!=='custom';
 export const sequence=t=>t.notes.map(n=>n.replace(/\d+$/,'')).join('');
 export function description(t){
  if(t.route==='/')return 'Free online guitar tuner: use your microphone, select a string or play reference tones. Standard and alternate tunings, no account or download.';
