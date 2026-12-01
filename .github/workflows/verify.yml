@@ -29,7 +29,6 @@ jobs:
         run: node scripts/seo-audit.mjs
       - name: Install isolated QA dependencies and audit full tree
         run: |
-          npm install --prefix qa --package-lock-only --ignore-scripts
           npm ci --prefix qa --ignore-scripts
           npm audit --prefix qa --include=dev --audit-level=high
           ln -s "$PWD/qa/node_modules" node_modules
@@ -61,7 +60,6 @@ jobs:
       - run: npm ci && npm run build
       - name: Install isolated QA dependencies and audit full tree
         run: |
-          npm install --prefix qa --package-lock-only --ignore-scripts
           npm ci --prefix qa --ignore-scripts
           npm audit --prefix qa --include=dev --audit-level=high
           ln -s "$PWD/qa/node_modules" node_modules
@@ -78,12 +76,9 @@ jobs:
       - run: npm ci && SITE_URL=https://guitartuningtools.com RELEASE_READY=1 SEO_VERIFIED=1 CONTACT_EMAIL=contact@guitartuningtools.com npm run build
       - name: Install isolated QA dependencies and audit full tree
         run: |
-          npm install --prefix qa --package-lock-only --ignore-scripts
           npm ci --prefix qa --ignore-scripts
           npm audit --prefix qa --include=dev --audit-level=high
           ln -s "$PWD/qa/node_modules" node_modules
-      - name: Export generated QA lock for review
-        run: node -e 'const s=JSON.stringify(require("./qa/package-lock.json"));for(let i=0;i<s.length;i+=3000)console.log("QA_LOCK_CHUNK "+s.slice(i,i+3000));console.log("QA_LOCK_END "+s.length)'
       - run: ./node_modules/.bin/playwright install --with-deps chromium
       - run: node scripts/quality-lab.mjs
       - uses: actions/upload-artifact@v6
