@@ -13,7 +13,7 @@ try{
  }
  const seen=new Set(['/']),queue=['/'];while(queue.length){const next=queue.shift();for(const r of links.get(next)||[])if(routes.includes(r)&&!seen.has(r)){seen.add(r);queue.push(r)}}assert.equal(seen.size,routes.length,'Unreachable page: '+routes.filter(r=>!seen.has(r)));
  const sitemap=[...read('/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.equal(sitemap.length,46);assert.equal(new Set(sitemap).size,46);assert.match(read('/robots.txt'),/User-agent: OAI-SearchBot\nAllow: \//);assert.ok(!read('/_headers').includes('X-Robots-Tag: noindex'));
- for(const bot of crawlers){assert.ok(allowed(read('/robots.txt'),bot,'/'));assert.ok(allowed(read('/robots.txt'),bot,'/tuning/drop-c/'));assert.ok(read('/robots.txt').includes('User-agent: '+bot+'\nAllow: /'))}
+ for(const bot of crawlers){for(const u of sitemap)assert.ok(allowed(read('/robots.txt'),bot,new URL(u).pathname),bot+' '+u);assert.ok(read('/robots.txt').includes('User-agent: '+bot+'\nAllow: /'))}
  assert.equal(allowed('User-agent: *\nDisallow: /\nUser-agent: Googlebot\nAllow: /','Googlebot','/'),true);
  assert.equal(allowed('User-agent: OAI-SearchBot\nDisallow: /\nUser-agent: OAI-SearchBot\nAllow: /tuning/','OAI-SearchBot','/'),false);
  assert.equal(allowed('User-agent: OAI-SearchBot\nDisallow: /\nUser-agent: OAI-SearchBot\nAllow: /tuning/','OAI-SearchBot','/tuning/drop-c/'),true);
@@ -21,7 +21,7 @@ try{
  const testEmail='contact@guitartuningtools.com',encoded='37'+[...testEmail].map(c=>(c.charCodeAt(0)^0x37).toString(16).padStart(2,'0')).join('');
  assert.ok(hasContact('<a href="mailto:'+testEmail+'">Contact</a>',testEmail));
  assert.ok(hasContact('<span data-cfemail="'+encoded+'"></span>',testEmail));assert.ok(!hasContact('<span data-cfemail="'+encoded+'"></span>','wrong@example.com'));
- assert.equal(count,42);assert.match(html('/tuning/open-f'),/CFCFAF uses C2/);assert.match(html('/tuning/standard'),/Standard guitar tuning: EADGBE/);assert.match(html('/'),/Quick start: tune a guitar online/);
+ assert.match(read('/icon.svg'),/fill="#1b302c"/);assert.match(read('/icon.svg'),/stroke="#f0c58b"/);assert.equal(count,42);assert.match(html('/tuning/open-f'),/CFCFAF uses C2/);assert.match(html('/tuning/standard'),/Standard guitar tuning: EADGBE/);assert.match(html('/'),/Quick start: tune a guitar online/);
  console.log('SEO/GEO: '+routes.length+' unique titles/descriptions; '+seen.size+' statically reachable pages; '+count+' fixed-preset answer sections; 46 canonical sitemap entries; validated structured data and search crawler policy.');
  build();assert.match(read('/robots.txt'),/Disallow: \//);assert.match(html('/'),/noindex,follow/);assert.ok(!fs.existsSync('dist/sitemap.xml'));assert.ok(!html('/').includes('application/ld+json'));
  console.log('Preview gate preserved. No ranking or AI citation claims.');
