@@ -44,18 +44,6 @@ jobs:
         run: node scripts/cache-update-test.mjs
       - name: Verify isolated audio build
         run: AUDIO_ONLY=1 npm run build && node scripts/check-build.mjs
-      - name: Check live crawler access (monthly/manual)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        env:
-          SITE_URL: https://guitartuningtools.com
-        run: node scripts/crawler-live.mjs
-      - name: Check production site
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        env:
-          SITE_URL: https://guitartuningtools.com
-          EXPECT_CONTACT: contact@guitartuningtools.com
-          EXPECT_COMMIT: ${{ github.sha }}
-        run: node scripts/check-live.mjs
   quality-lab:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -95,9 +83,9 @@ jobs:
           REPORT_ONLY: '1'
         run: node scripts/crawler-live.mjs
   production-deployment-probe:
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -119,8 +107,17 @@ jobs:
         env:
           SITE_URL: https://guitartuningtools.com
         run: node scripts/crawler-live.mjs
+      - name: Verify hostname redirects and email DNS
+        if: always()
+        run: node scripts/domain-live.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: publication-reports
+          path: publication-reports/
+          if-no-files-found: ignore
   report-monthly-failure:
-    needs: [verify, quality-lab]
+    needs: [verify, quality-lab, production-deployment-probe]
     if: failure() && github.event_name == 'schedule'
     runs-on: ubuntu-24.04
     permissions:
