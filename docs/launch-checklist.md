@@ -1,15 +1,17 @@
-# Launch checklist — 2026-12-01
+# Launch checklist — current release
 
-Public search results (not geo-controlled Google US rankings) show dedicated alternate-tuning tools:
-- https://guitartuner.io/tuning/drop-c and https://gtdb.org/guitar-tuner/cgcfad — Drop C / CGCFAD
-- https://musescore.com/tools/guitar-tuner/drop-c — Drop C
-- https://tuner.love/guitar-tuner/ — Drop D, Eb, D standard, Drop B, Drop A, FACGCE, open tunings
-- https://tunableapp.com/free-tuner/guitar/open-d/ — Open D
-- https://urtuner.com/tuning/facgce/ — FACGCE
-- https://www.fender.com/online-guitar-tuner/ — standard and alternate tuner
+The canonical domain and all 45 product routes are live. See [current production release status](current-release-status.md) for evidence and [remaining release gates](remaining-release-gates-20261201.md) for external acceptance.
 
-Ten priority pages have specific titles, original comparisons and relevant internal links. Preserve 582 mapped terms, 45 routes and three deferred index candidates. Public search does not establish US ranks or updated volumes.
+- [x] Confirm canonical domain and contact configuration; production HTTPS and main commit match.
+- [x] Publish all 45 product pages and four policy pages; sitemap 49 URLs, canonical and robots validated.
+- [x] 582 keyword mappings; public intent evidence and historical US export matched 41/41.
+- [x] Locked QA dependency audit, unit/browser/accessibility/performance regression and local rollback.
+- [x] Actual canonical CFCFAF redirect verification and current ad-free CSP/microphone policy.
+- [x] Google/Bing property ownership; IndexNow submission received (HTTP 202, not completed indexing).
+- [x] Monthly GitHub-only verification and issue notification drill.
+- [ ] Approved ad provider, live certified CMP and separate audio origin.
+- [ ] Physical instrument and device microphone matrix.
+- [ ] Fresh controlled US ranks, dashboard sitemap acceptance, third-party backlink publication.
+- [ ] Cloudflare actual rollback and repository branch protection.
 
-Cloudflare Pages: main, npm run build, dist, Node 22. Preview https://guitar-tuner-e5e.pages.dev/ stays noindex. Check /version.json against main. No confirmed domain or email; no purchase, DNS or mailbox action. After owner confirmation attach domain, verify TLS and redirects, set SITE_URL, CONTACT_EMAIL, RELEASE_READY=1 and SEO_VERIFIED=1 in Pages. Set GitHub SITE_URL variable. Verify Search Console and Bing ownership then submit sitemap. Redirect preview host where appropriate.
-
-Two-origin browser test uses local origins and fake capture. No ad traffic is sent. Real Windows/macOS/iOS/Android and guitar/bass/paired-string tests remain open. Enable ads only after provider approval, actual ad-free origin verification, applicable consent/privacy compliance and owner confirmation. Record production deployment ID, measure real URL performance, test rollback then restore release, verify mailbox reception. GitHub monthly job remains the only scheduler.
+Owner-deferred: mailbox receipt, www and pages.dev canonical redirects. Do not block releases solely on these checks. No additional product routes or paid dependencies.
