@@ -1,0 +1,57 @@
+name: Verify site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 1 * *'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm audit --audit-level=high
+      - name: Install browser test tools
+        run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
+      - name: Browser regression (all routes)
+        run: node scripts/browser-test.mjs
+      - name: Verify isolated audio build
+        run: AUDIO_ONLY=1 npm run build && node scripts/check-build.mjs
+      - name: Check production site
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.SITE_URL != ''
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          EXPECT_COMMIT: ${{ github.sha }}
+        run: node scripts/check-live.mjs
+  report-monthly-failure:
+    needs: verify
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-24.04
+    permissions:
+      issues: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Open or update maintenance issue
+        shell: bash
+        run: |
+          title="Monthly automated site verification failed"
+          number=$(gh issue list --state open --search "$title in:title" --json number,title --jq '.[] | select(.title == "Monthly automated site verification failed") | .number' | head -n 1)
+          report="Automated verification failed: https://github.com/$GH_REPO/actions/runs/$GITHUB_RUN_ID"
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body "$report"
+          else
+            gh issue create --title "$title" --body "$report"
+          fi
