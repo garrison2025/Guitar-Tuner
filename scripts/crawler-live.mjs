@@ -3,7 +3,7 @@ import {crawlers,allowed} from './crawler-policy.mjs';import {tunings} from '../
 const base=new URL(process.env.SITE_URL||'https://guitartuningtools.com');
 const agents=['Mozilla/5.0 (compatible; SEO-GEO audit)',...crawlers];
 const paths=process.env.REPORT_ONLY==='1'?['/','/tuning/drop-c/','/tuning/']:[...tunings.filter(t=>t.indexCandidate).map(t=>t.route==='/'?'/':t.route+'/'),'/about/','/privacy/','/terms/','/sources/'];
-assert.equal(paths.length,process.env.REPORT_ONLY==='1'?3:46);
+assert.equal(paths.length,process.env.REPORT_ONLY==='1'?3:49);
 // Bound concurrency across agents to avoid artificial bursts against the production CDN.
 let active=0;const queue=[];async function limited(fn){if(active>=8)await new Promise(resolve=>queue.push(resolve));else active++;try{return await fn()}finally{if(queue.length)queue.shift()();else active--}}
 async function get(p,ua){try{const r=await limited(()=>fetch(new URL(p,base),{headers:{'User-Agent':ua},redirect:'follow',signal:AbortSignal.timeout(15000),cache:'no-store'}));return {status:r.status,url:r.url,robots:r.headers.get('x-robots-tag')||'',mitigated:r.headers.get('cf-mitigated')||'',body:await r.text()}}catch(e){return {status:0,url:'',robots:'',mitigated:'',body:'',error:String(e)}}}
