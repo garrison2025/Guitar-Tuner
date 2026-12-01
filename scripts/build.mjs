@@ -84,6 +84,7 @@ if(!audioOnly){
  for(const [route,body] of Object.entries(policies))await page(route,shell({route,title:route.slice(1),instrument:'directory',notes:[]},body,release));
  await write('404.html',shell({route:'/404',title:'Page not found',instrument:'directory',notes:[]},'<h1>Page not found</h1><p>'+link('/tuning/','Browse all tunings')+'</p>'));
  if(ads){await write('assets/ads-init.js','(window.adsbygoogle=window.adsbygoogle||[]).push({});');await write('ads.txt','google.com, '+client.replace(/^ca-/,'')+', DIRECT, f08c47fec0942fa0\n')}
+ if(release&&site==='https://guitartuningtools.com')await write('4fb85c2d29173cfffe0eac404d9f4721c.txt','4fb85c2d29173cfffe0eac404d9f4721c\n');
  if(release)await write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...tunings.filter(t=>t.indexCandidate).map(t=>t.route),...Object.keys(policies)].map(r=>'<url><loc>'+esc(site+url(r))+'</loc></url>').join('')+'</urlset>');
  await write('_redirects',[['/tuning/drop-csharp','/tuning/drop-c-sharp'],['/tuning/full-step-down','/tuning/d-standard'],['/tuning/dadgbe','/tuning/drop-d'],['/tuning/dadgbd','/tuning/double-drop-d'],['/tuning/dgdgbd','/tuning/open-g'],['/tuning/drop-fsharp','/tuning/drop-f-sharp'],['/tuning/drop-gsharp','/tuning/drop-g-sharp'],['/custom','/custom-tuner']].map(([a,b])=>a+' '+url(b)+' 301').concat(['/tuning/cfcfaf /tuning/open-f/#variant=alternate 301','/tuning/cfcfaf/ /tuning/open-f/#variant=alternate 301']).join('\n')+'\n');
 }else{
