@@ -1,0 +1,13 @@
+{
+  "name": "guitar-tuner-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "lighthouse": "13.6.0",
+    "playwright": "1.58.2"
+  }
+}
