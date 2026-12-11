@@ -22,6 +22,34 @@ const special=await browser.newContext({viewport:{width:1440,height:900},acceptD
 await q.locator('.studio-settings summary').click();await q.locator('#a4').fill('432');await q.locator('#a4').press('Tab');await q.locator('#capo-enabled').check();await q.locator('#capo').fill('2');await q.locator('#capo').press('Tab');await q.locator('#left').check();await q.locator('#detail-panel summary').click();
 const [svg]=await Promise.all([q.waitForEvent('download'),q.locator('#svg-export').click()]);const sv=await fs.readFile(await svg.path(),'utf8');assert.match(sv,/A4 432 Hz/);assert.match(sv,/Capo 2/);assert.match(sv,/<svg/);const [png]=await Promise.all([q.waitForEvent('download'),q.locator('#png-export').click()]);const pb=await fs.readFile(await png.path());assert.equal(pb.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(pb.readUInt32BE(16),760);assert.equal(pb.readUInt32BE(20),286);
 await q.emulateMedia({media:'print'});assert.ok(await q.locator('#print-sheet').isVisible());assert.equal(await q.locator('#print-sheet tbody tr').count(),6);assert.match(await q.locator('#print-sheet').innerText(),/A4 = 432 Hz · Capo 2/);const pdf=await q.pdf({format:'A4'});assert.ok(pdf.subarray(0,5).toString()==='%PDF-');await q.emulateMedia({media:'screen'});assert.equal(await q.locator('#print-sheet').isVisible(),false);
+// Verify existing product-specific motion without adding decorative effects.
+for(const width of [390,1440])for(const reducedMotion of ['no-preference','reduce']){
+ const mc=await browser.newContext({viewport:{width,height:900},reducedMotion});
+ try{
+  // Override only the device capability hint to exercise both motion policies in CI.
+  await mc.addInitScript(()=>{Object.defineProperty(navigator,'hardwareConcurrency',{get:()=>8});});
+  const mp=await mc.newPage();
+  await mp.goto('http://127.0.0.1:4173/');
+  await mp.locator('#strings .tone-button').first().waitFor();
+  const policy=await mp.locator('html').getAttribute('data-motion');
+  await mp.locator('#loop').check();
+  await mp.locator('#strings .tone-button').first().click();
+  await mp.waitForFunction(()=>document.querySelector('#tuner')?.dataset.transport==='playing'&&document.querySelector('.head-string.playing .head-wire'));
+  assert.equal(await mp.locator('#reading-label').innerText(),'REFERENCE NOTE');
+  assert.equal(await mp.locator('#frequency-value').innerText(),'—');
+  assert.equal(await mp.locator('.head-string.playing').count(),1);
+  const name=await mp.locator('.head-string.playing .head-wire').evaluate(e=>getComputedStyle(e).animationName);
+  assert.equal(name,policy==='full'?'wire-vibrate':'none');
+  if(reducedMotion==='reduce')assert.equal(policy,'minimal');
+  await mp.locator('#stop-tone').click();
+  assert.equal(await mp.locator('.head-string.playing').count(),0);
+  assert.equal(await mp.locator('#tuner').getAttribute('data-transport'),'idle');
+  assert.equal(await mp.locator('#frequency-value').innerText(),'—');
+  assert.equal(await mp.locator('.head-wire').evaluateAll(es=>es.some(e=>e.getAnimations().some(a=>a.animationName==='wire-vibrate'))),false);
+  await mp.screenshot({path:'ui-screenshots/reference-motion-'+width+'-'+reducedMotion+'.png',fullPage:false});
+ }finally{await mc.close();}
+}
+console.log('Reference motion: actual playback/stop state, no fake measurement, normal/reduced policy — four cases PASS');
 await q.emulateMedia({reducedMotion:'reduce'});await q.waitForFunction(()=>document.documentElement.dataset.motion==='minimal');assert.equal(await q.locator('#needle').evaluate(e=>getComputedStyle(e).transitionDuration),'0s');assert.equal(await q.locator('#detected').evaluate(e=>getComputedStyle(e).animationName),'none');await q.emulateMedia({reducedMotion:'no-preference'});await special.close();const denied=await browser.newContext();await denied.addInitScript(()=>{Object.defineProperty(navigator.mediaDevices,'getUserMedia',{value:async()=>{throw new DOMException('test','NotAllowedError')}})});const d=await denied.newPage();await d.goto('http://127.0.0.1:4173/tuning/drop-c/');await d.locator('#mic').click();await d.waitForFunction(()=>document.querySelector('#status').textContent.includes('permission denied'));assert.equal(await d.locator('#mic').innerText(),'Start microphone');await denied.close();console.log('Paired courses, focus, playback preferences, denied mic, SVG/PNG download and print PDF verified (simulated browser).');
 console.log('Browser: 45 routes, mobile layout, desktop/mobile above-fold mic, theme switch, screenshots, fake microphone, custom preset, reference controls, directory filter passed');
 }finally{await browser?.close();server.kill();await fs.rm(tmp,{recursive:true,force:true})}
